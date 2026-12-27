@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDUPRO | Ta'lim markazi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">EDU<span>PRO</span></a>
+
+      <div class="nav-links">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#courses">Kurslar</a>
+        <a href="#contact">Aloqa</a>
+      </div>
+
+      <a href="#contact" class="nav-btn">Bog'lanish</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="tag">KELAJAGINGIZNI BIZ BILAN QURING</p>
+      <h1>Bilim bilan <span>kelajak</span> sari!</h1>
+      <p class="description">
+        Zamonaviy ta'lim, tajribali ustozlar va
+        sifatli darslar orqali maqsadingizga erishing.
+      </p>
+      <a href="#courses" class="main-btn">Kurslarni ko'rish →</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Biz haqimizda</h2>
+    <p>EDUPRO — bilim va rivojlanish uchun zamonaviy ta'lim markazi.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Bizning kurslar</h2>
+    <div class="course-list">
+      <div class="course">🇬🇧 Ingliz tili</div>
+      <div class="course">💻 IT va dasturlash</div>
+      <div class="course">📐 Matematika</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Biz bilan bog'laning</h2>
+    <p>Telefon: +998 90 123 45 67</p>
+  </section>
+
+  <footer>© 2026 EDUPRO. Barcha huquqlar himoyalangan.</footer>
+
+  <script src="script.js"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
